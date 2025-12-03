@@ -1,0 +1,4 @@
+requests==2.31.0
+Flask==3.0.0
+debugpy==1.8.17
+pydevd==3.4.1
